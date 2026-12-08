@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources xmlns:tools="http://schemas.android.com/tools" tools:keep="@string/gcm_defaultSenderId,@string/google_storage_bucket,@string/project_id,@string/google_api_key,@string/google_crash_reporting_api_key,@string/google_app_id,@string/default_web_client_id">
+  <string name="gcm_defaultSenderId" translatable="false">520247447253</string>
+  <string name="google_storage_bucket" translatable="false">nusantara-heritage-and-tour.firebasestorage.app</string>
+  <string name="project_id" translatable="false">nusantara-heritage-and-tour</string>
+  <string name="google_api_key" translatable="false">AIzaSyAkYQcZA4kKhTAUKTOTJWsz7iq7nm2JjAc</string>
+  <string name="google_crash_reporting_api_key" translatable="false">AIzaSyAkYQcZA4kKhTAUKTOTJWsz7iq7nm2JjAc</string>
+  <string name="google_app_id" translatable="false">1:520247447253:android:8fde5052d04ad5784bdc5c</string>
+  <string name="default_web_client_id" translatable="false">520247447253-lbeft9kmrfkla3fe5u4fptpgetgiqrg5.apps.googleusercontent.com</string>
+</resources>
