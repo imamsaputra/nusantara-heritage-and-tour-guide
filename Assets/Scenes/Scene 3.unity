@@ -2289,7 +2289,7 @@ GameObject:
   - component: {fileID: 463980410}
   - component: {fileID: 463980409}
   m_Layer: 5
-  m_Name: Button orange
+  m_Name: Button klik orange
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2358,9 +2358,9 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 891540548}
-        m_TargetAssemblyTypeName: SceneLoader, Assembly-CSharp
-        m_MethodName: LoadScene
+      - m_Target: {fileID: 891540550}
+        m_TargetAssemblyTypeName: StampCollector, Assembly-CSharp
+        m_MethodName: GoToScene
         m_Mode: 5
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -3915,6 +3915,7 @@ GameObject:
   m_Component:
   - component: {fileID: 891540549}
   - component: {fileID: 891540548}
+  - component: {fileID: 891540550}
   m_Layer: 0
   m_Name: SceneLoader
   m_TagString: Untagged
@@ -3934,6 +3935,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b0cc5864c1bbf9e469a0706f64378b6c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SceneLoader
+  usernameInput: {fileID: 0}
+  passwordInput: {fileID: 0}
+  usernameBenar: admin
+  passwordBenar: 12345
+  namaSceneTujuan: Scene2
 --- !u!4 &891540549
 Transform:
   m_ObjectHideFlags: 0
@@ -3949,6 +3955,18 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &891540550
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 891540547}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: be40a126651a48745a8c4508e7056948, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::StampCollector
 --- !u!1 &919829712
 GameObject:
   m_ObjectHideFlags: 0
